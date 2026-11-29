@@ -4417,7 +4417,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-11-29T18:06:01.937961+01:00"
+      "updated_at": "2026-11-30T00:21:15.529956+01:00"
     },
     "matches": [
       {
@@ -4537,9 +4537,9 @@
         "match_day": 99,
         "begin": "2026-11-29T17:00:00+01:00",
         "confirmed": true,
-        "result": null,
+        "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170184",
-        "updated_at": "2026-11-29T18:06:17.208131+01:00",
+        "updated_at": "2026-11-30T00:21:30.957003+01:00",
         "enemy_team": {
           "id": 212417,
           "name": "Elektrolyse &amp; Söhne",
@@ -5157,7 +5157,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211794.jpg?1790878967",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211794",
-      "updated_at": "2026-11-29T18:05:38.498472+01:00"
+      "updated_at": "2026-11-30T00:20:53.214294+01:00"
     },
     "matches": [
       {
@@ -5211,7 +5211,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5266,7 +5266,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5321,7 +5321,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5332,9 +5332,9 @@
         "match_day": 99,
         "begin": "2026-11-29T19:00:00+01:00",
         "confirmed": true,
-        "result": null,
+        "result": "2:0",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170170",
-        "updated_at": "2026-11-29T18:06:15.188278+01:00",
+        "updated_at": "2026-11-30T00:21:28.936385+01:00",
         "enemy_team": {
           "id": 212733,
           "name": "Ghost Impact Gaming Duckies",
@@ -5342,7 +5342,43 @@
           "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212733",
           "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212733.jpg?1785787826"
         },
-        "team_lineup": []
+        "team_lineup": [
+          {
+            "id": 1486717,
+            "summoner_name": "UIC Lynx#XIV",
+            "name": "UIC Lynx",
+            "is_leader": false,
+            "updated_at": "2026-11-29T07:05:39.284210+01:00"
+          },
+          {
+            "id": 1881159,
+            "summoner_name": "UIC Schlnken#UIC",
+            "name": "Schinkenowo",
+            "is_leader": false,
+            "updated_at": "2026-11-23T13:21:35.539091+01:00"
+          },
+          {
+            "id": 2192699,
+            "summoner_name": "UIC trance#zzxo",
+            "name": "trancegodzx",
+            "is_leader": false,
+            "updated_at": "2026-11-29T04:54:02.395493+01:00"
+          },
+          {
+            "id": 2315892,
+            "summoner_name": "UIC SoulxEater#1908",
+            "name": "Soul_Eater190",
+            "is_leader": false,
+            "updated_at": "2026-11-23T13:21:35.544713+01:00"
+          },
+          {
+            "id": 2316693,
+            "summoner_name": "UIC Angie6875#555",
+            "name": "Angie6875",
+            "is_leader": true,
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
+          }
+        ]
       },
       {
         "id": 44760,
@@ -5395,7 +5431,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5450,7 +5486,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5505,7 +5541,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       },
@@ -5560,7 +5596,7 @@
             "summoner_name": "UIC Angie6875#555",
             "name": "Angie6875",
             "is_leader": true,
-            "updated_at": "2026-11-23T13:21:35.524115+01:00"
+            "updated_at": "2026-11-29T19:06:01.102353+01:00"
           }
         ]
       }
