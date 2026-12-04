@@ -555,7 +555,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-04T07:21:10.901036+01:00"
+      "updated_at": "2026-12-04T16:21:16.229737+01:00"
     },
     "matches": [
       {
@@ -567,7 +567,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170312",
-        "updated_at": "2026-12-04T07:21:41.273519+01:00",
+        "updated_at": "2026-12-04T16:21:45.570695+01:00",
         "enemy_team": null,
         "team_lineup": [
           {
@@ -1097,7 +1097,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-04T07:21:15.946745+01:00"
+      "updated_at": "2026-12-04T16:21:21.277933+01:00"
     },
     "matches": [
       {
@@ -1109,7 +1109,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170317",
-        "updated_at": "2026-12-04T07:21:45.322706+01:00",
+        "updated_at": "2026-12-04T16:21:50.604251+01:00",
         "enemy_team": null,
         "team_lineup": []
       },
@@ -1856,7 +1856,7 @@
         "confirmed": true,
         "result": "2:0",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170283",
-        "updated_at": "2026-12-04T07:21:43.293815+01:00",
+        "updated_at": "2026-12-04T16:21:47.583200+01:00",
         "enemy_team": {
           "id": 211796,
           "name": "Bielefeld eSports Alliance Zenkai",
@@ -4518,7 +4518,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-04T07:21:18.981786+01:00"
+      "updated_at": "2026-12-04T16:21:24.299697+01:00"
     },
     "matches": [
       {
@@ -4970,7 +4970,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170305",
-        "updated_at": "2026-12-04T07:21:20.127070+01:00",
+        "updated_at": "2026-12-04T16:21:26.459648+01:00",
         "enemy_team": {
           "id": 207571,
           "name": "OMNI Falcons",
