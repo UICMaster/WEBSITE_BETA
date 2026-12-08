@@ -555,7 +555,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-08T12:06:03.630472+01:00"
+      "updated_at": "2026-12-08T23:35:29.945051+01:00"
     },
     "matches": [
       {
@@ -622,7 +622,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170386",
-        "updated_at": "2026-12-08T12:06:25.465955+01:00",
+        "updated_at": "2026-12-08T13:51:30.578954+01:00",
         "enemy_team": {
           "id": 212127,
           "name": "Aim High",
@@ -1005,9 +1005,9 @@
         "match_day": 5,
         "begin": "2026-12-08T20:00:00+01:00",
         "confirmed": true,
-        "result": null,
+        "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170416",
-        "updated_at": "2026-12-08T12:07:11.955785+01:00",
+        "updated_at": "2026-12-08T23:35:50.545559+01:00",
         "enemy_team": {
           "id": 90392,
           "name": "BS eSports",
@@ -1054,6 +1054,19 @@
         ]
       },
       {
+        "id": 45057,
+        "match_id": 1170425,
+        "match_type": "playoff",
+        "match_day": 6,
+        "begin": "2026-12-12T18:00:00+01:00",
+        "confirmed": true,
+        "result": null,
+        "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170425",
+        "updated_at": "2026-12-08T23:35:38.286160+01:00",
+        "enemy_team": null,
+        "team_lineup": []
+      },
+      {
         "id": 45031,
         "match_id": 1170404,
         "match_type": "playoff",
@@ -1062,7 +1075,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170404",
-        "updated_at": "2026-12-08T12:06:49.720571+01:00",
+        "updated_at": "2026-12-08T17:50:52.822317+01:00",
         "enemy_team": {
           "id": 212823,
           "name": "!Uncs still got it",
@@ -1268,7 +1281,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-08T12:06:08.690306+01:00"
+      "updated_at": "2026-12-08T23:35:31.987310+01:00"
     },
     "matches": [
       {
@@ -1335,7 +1348,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170336",
-        "updated_at": "2026-12-08T12:06:35.580370+01:00",
+        "updated_at": "2026-12-08T13:51:40.665835+01:00",
         "enemy_team": {
           "id": 177843,
           "name": "WO IST DER GRINDER",
@@ -2143,7 +2156,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170346",
-        "updated_at": "2026-12-08T12:06:58.800005+01:00",
+        "updated_at": "2026-12-08T23:35:37.268794+01:00",
         "enemy_team": {
           "id": 183341,
           "name": "Randomly Inting People",
@@ -4805,7 +4818,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-08T12:06:11.738791+01:00"
+      "updated_at": "2026-12-08T23:35:34.026047+01:00"
     },
     "matches": [
       {
@@ -5257,7 +5270,7 @@
         "confirmed": true,
         "result": "2:1",
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170343",
-        "updated_at": "2026-12-08T12:06:40.624301+01:00",
+        "updated_at": "2026-12-08T13:51:45.671085+01:00",
         "enemy_team": {
           "id": 211813,
           "name": "Wait we're goated",
@@ -5312,7 +5325,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170349",
-        "updated_at": "2026-12-08T12:07:03.889898+01:00",
+        "updated_at": "2026-12-08T23:35:45.337446+01:00",
         "enemy_team": {
           "id": 118189,
           "name": "Boosted Muchachos",
