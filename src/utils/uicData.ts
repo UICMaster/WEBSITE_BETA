@@ -27,8 +27,14 @@ export const communityCount = "500+";
 export const discordInviteUrl = "https://discord.gg/ultrainstinctcrew";
 
 export interface NextMatchStarter {
+  playerId: string;
   name: string;
+  shortName: string;
   role: string;
+  roleIconSrc: string;
+  photoSrc: string;
+  tierShort: string;
+  isCaptain: boolean;
 }
 
 export interface NextMatchInfo {
@@ -44,6 +50,7 @@ export interface NextMatchInfo {
   teamLogo: string;
   teamTier: string;
   teamTierShort: string;
+  teamRecord: string;
   teamLink: string | null;
   matchDay: number | null;
   matchLink: string | null;
@@ -64,8 +71,126 @@ export interface NextMatchInfo {
 const now = new Date();
 const liveCutoffMs = now.getTime() - 3 * 3600 * 1000;
 const recentDrawCutoffMs = now.getTime() - 21 * 86400 * 1000;
-const ROLE_ORDER: Record<string, number> = { TOP: 1, JGL: 2, MID: 3, BOT: 4, SUP: 5 };
+const CANONICAL_LANES = ['TOP', 'JGL', 'MID', 'BOT', 'SUP'] as const;
 const teamAssetMap = (import.meta as any).glob('/public/assets/teams/*.{webp,png,jpg,svg}');
+const profileAssetMap = (import.meta as any).glob('/public/assets/profile/*.{webp,png}');
+
+const formatCompactTier = (rawTier?: string, lp?: number): string => {
+  const t = String(rawTier || '').trim().toUpperCase();
+  if (!t || t === 'UNRANKED' || t === 'RECRUITING') return 'UNRANKED';
+  if (t.startsWith('CHALLENGER')) return lp ? `CHALL ${lp}` : 'CHALL';
+  if (t.startsWith('GRANDMASTER')) return lp ? `GM ${lp}` : 'GM';
+  if (t.startsWith('MASTER')) return 'MASTER';
+  const match = /^(DIAMOND|EMERALD|PLATINUM|GOLD|SILVER|BRONZE|IRON)\s*(IV|III|II|I)?$/.exec(t);
+  if (!match) return t;
+  const shortMap: Record<string, string> = {
+    DIAMOND: 'DIA',
+    EMERALD: 'EME',
+    PLATINUM: 'PLAT',
+    GOLD: 'GOLD',
+    SILVER: 'SIL',
+    BRONZE: 'BRZ',
+    IRON: 'IRON'
+  };
+  const base = shortMap[match[1]] || match[1];
+  return match[2] ? `${base} ${match[2]}` : base;
+};
+
+const normalizeRole = (role?: string): string => {
+  const r = String(role || '').trim().toUpperCase();
+  if (r === 'ADC') return 'BOT';
+  return r || 'SUB';
+};
+
+const getRoleIconSrc = (role: string): string => {
+  const key = ['TOP', 'JGL', 'MID', 'BOT', 'SUP'].includes(role) ? role.toLowerCase() : 'sub';
+  return `/assets/roles/${key}.webp`;
+};
+
+const buildTeamStarters = (teamKey: string): NextMatchStarter[] => {
+  const rawList = Array.isArray(rosters[teamKey]) ? rosters[teamKey] : [];
+  const metaRoster = Array.isArray(teams[teamKey]?.roster) ? teams[teamKey].roster : [];
+
+  const candidates = rawList
+    .filter((p) => p && p.tier !== 'RECRUITING')
+    .map((p) => {
+      const mp = metaRoster.find(
+        (m: any) =>
+          (m.playerId && m.playerId === p.playerId) ||
+          (m.gameName && p.name && m.gameName.toLowerCase() === String(p.name).toLowerCase())
+      );
+      const role = normalizeRole(p.role || mp?.role);
+      const isCoach = role === 'COH' || role === 'COACH';
+      const isSubstitute = mp?.rosterStatus === 'substitute' || role === 'SUB';
+      const pid = String(p.playerId || mp?.playerId || 'unknown');
+      const hasWebp = `/public/assets/profile/${pid}.webp` in profileAssetMap;
+      const hasPng = `/public/assets/profile/${pid}.png` in profileAssetMap;
+      const photoSrc = hasWebp
+        ? `/assets/profile/${pid}.webp`
+        : hasPng
+          ? `/assets/profile/${pid}.png`
+          : '/assets/profile/profile_placeholder.webp';
+      const fullName = String(p.name || mp?.gameName || 'Spieler');
+      const shortName = fullName.replace(/^UIC\s+/i, '').trim() || fullName;
+
+      return {
+        playerId: pid,
+        name: fullName,
+        shortName,
+        role,
+        isCoach,
+        isSubstitute,
+        isCaptain: Boolean(mp?.isCaptain),
+        photoSrc,
+        tierShort: formatCompactTier(p.tier, p.lp)
+      };
+    })
+    .filter((c) => !c.isCoach);
+
+  const used = new Set<number>();
+  const picked: NextMatchStarter[] = [];
+
+  for (const lane of CANONICAL_LANES) {
+    let idx = candidates.findIndex((c, i) => !used.has(i) && !c.isSubstitute && c.role === lane);
+    if (idx === -1) {
+      idx = candidates.findIndex((c, i) => !used.has(i) && c.role === lane);
+    }
+    if (idx !== -1) {
+      used.add(idx);
+      const c = candidates[idx];
+      picked.push({
+        playerId: c.playerId,
+        name: c.name,
+        shortName: c.shortName,
+        role: lane,
+        roleIconSrc: getRoleIconSrc(lane),
+        photoSrc: c.photoSrc,
+        tierShort: c.tierShort,
+        isCaptain: c.isCaptain
+      });
+    }
+  }
+
+  for (let i = 0; i < candidates.length && picked.length < 5; i++) {
+    if (used.has(i)) continue;
+    used.add(i);
+    const c = candidates[i];
+    const fallbackLane = CANONICAL_LANES[picked.length] || c.role;
+    const resolvedRole = c.role === 'SUB' ? fallbackLane : c.role;
+    picked.push({
+      playerId: c.playerId,
+      name: c.name,
+      shortName: c.shortName,
+      role: resolvedRole,
+      roleIconSrc: getRoleIconSrc(resolvedRole),
+      photoSrc: c.photoSrc,
+      tierShort: c.tierShort,
+      isCaptain: c.isCaptain
+    });
+  }
+
+  return picked;
+};
 
 const isPlayoffType = (typeVal: unknown): boolean =>
   /playoff|tiebreaker|relegation|promotion|final/i.test(String(typeVal || ''));
@@ -100,13 +225,25 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
         ? `/assets/teams/${teamKey}.png`
         : teamObj.api_meta?.logo_url || '/assets/logo/logo.svg');
 
-  const teamRoster = [...(rosters[teamKey] || [])].sort(
-    (a, b) => (ROLE_ORDER[a.role] || 99) - (ROLE_ORDER[b.role] || 99)
-  );
-  const starters: NextMatchStarter[] = teamRoster.slice(0, 5).map((p) => ({
-    name: p.name || "Spieler",
-    role: p.role || "SUB"
-  }));
+  const starters: NextMatchStarter[] = buildTeamStarters(teamKey);
+
+  let sWins = 0;
+  let sLosses = 0;
+  let sDraws = 0;
+  for (const pm of matches) {
+    if (typeof pm.result === 'string' && /^\d+:\d+$/.test(pm.result.trim())) {
+      const [u, th] = pm.result.trim().split(':').map(Number);
+      if (u > th) sWins++;
+      else if (u < th) sLosses++;
+      else sDraws++;
+    }
+  }
+  const teamRecord =
+    sWins + sLosses + sDraws > 0
+      ? sDraws > 0
+        ? `${sWins}S / ${sDraws}U / ${sLosses}N`
+        : `${sWins}S / ${sLosses}N`
+      : teamTierShort;
 
   for (const m of matches) {
     if (m.prime_league_link) {
@@ -119,7 +256,7 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
 
     const isPlayoff = isPlayoffType(m.match_type);
     const stageLabel = isPlayoff
-      ? (m.match_day ? `PLAYOFFS • RUNDE ${m.match_day}` : 'PLAYOFFS')
+      ? (m.match_day ? `PLAYOFFS RUNDE ${m.match_day}` : 'PLAYOFFS')
       : (m.match_day ? `SPIELTAG ${m.match_day}` : 'SPIELTAG');
     const mDate = m.begin ? new Date(m.begin) : null;
     const ts = mDate ? mDate.getTime() : NaN;
@@ -142,6 +279,7 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
           teamLogo,
           teamTier,
           teamTierShort,
+          teamRecord,
           teamLink,
           matchDay: m.match_day ?? null,
           matchLink: m.prime_league_link || null,
@@ -190,6 +328,7 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
             teamLogo,
             teamTier,
             teamTierShort,
+            teamRecord,
             teamLink,
             matchDay: m.match_day ?? null,
             matchLink: m.prime_league_link || null,
@@ -235,6 +374,7 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
         teamLogo,
         teamTier,
         teamTierShort,
+        teamRecord,
         teamLink,
         matchDay: m.match_day ?? null,
         matchLink: m.prime_league_link || null,
@@ -280,10 +420,7 @@ for (const [teamKey, teamObj] of Object.entries(primeStats)) {
 allUpcomingMatches.sort((a, b) => a.timestamp - b.timestamp);
 allCompletedMatches.sort((a, b) => b.timestamp - a.timestamp);
 
-const fallbackStarters: NextMatchStarter[] = (rosters.prime || []).slice(0, 5).map((p) => ({
-  name: p.name || "Spieler",
-  role: p.role || "SUB"
-}));
+const fallbackStarters: NextMatchStarter[] = buildTeamStarters('prime');
 
 export const nextMatch: NextMatchInfo =
   allUpcomingMatches[0] ||
@@ -300,6 +437,7 @@ export const nextMatch: NextMatchInfo =
     teamLogo: "/assets/teams/prime.webp",
     teamTier: primeTier,
     teamTierShort: primeTierShort,
+    teamRecord: primeTierShort,
     teamLink: primeStats.prime?.api_meta?.prime_league_link || null,
     matchDay: null,
     matchLink: null,
