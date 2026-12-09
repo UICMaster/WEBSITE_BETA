@@ -7,12 +7,12 @@ import { totalTeams, communityCount, discordInviteUrl } from '../../utils/uicDat
   <div class="container">
     
     <div class="section-header">
-      <div class="section-badge-pill">ORGANISATION & COMMUNITY</div>
+      <div class="section-badge-pill">SEIT 2018 IN DER KLUFT</div>
       <h2 class="section-title">
-        STRUKTUR & <span class="text-gradient">ORGANISATION</span>
+        WER WIR <span class="text-gradient">SIND</span>
       </h2>
       <p class="section-desc">
-        Bei uns finden Spieler feste Teams, geregelten Ligabetrieb in der Prime League und eine starke Community. Vom Einstieg bis zum leistungsorientierten Wettbewerb begleiten wir unsere Spieler langfristig.
+        Was 2018 als kleine Stammrunde begann, ist heute die sportliche Heimat für {totalTeams} feste Prime-League-Teams. Egal ob erstes Ligaspiel oder Playoff-Serie in Division 4: Bei uns spielt niemand allein vor sich hin.
       </p>
     </div>
 
@@ -22,35 +22,34 @@ import { totalTeams, communityCount, discordInviteUrl } from '../../utils/uicDat
       <!-- Bento 1: Prime League Ladder Trajectory (Span 8) -->
       <div class="bento-card bento-span-8">
         <div class="card-meta">
-          <span class="meta-num">01</span>
-          <span class="meta-tag">LIGA & WETTKAMPF</span>
+          <span class="meta-tag">PRIME LEAGUE</span>
         </div>
         
-        <h3 class="card-title">LIGABETRIEB IN DER PRIME LEAGUE</h3>
+        <h3 class="card-title">{totalTeams} TEAMS IM FESTEN LIGABETRIEB</h3>
         <p class="card-body">
-          Erfolg im eSport verlangt Verlässlichkeit und klare Abläufe. Wir bieten {totalTeams} eigenständigen Teams feste Trainingszeiten, organisatorische Unterstützung bei den Spieltagen und eine kontinuierliche Förderung durch alle Spielklassen der Prime League.
+          Jedes unserer Rosters hat feste Trainingstage, eigene Teamleiter und einen klaren Platz im Ligasystem. Wir stellen Lineups von der Starter Division und Division 7 bis in Division 4 und begleiten Aufstiege über mehrere Splits hinweg.
         </p>
 
         <!-- Division Progression Strip -->
         <div class="ladder-strip">
           <div class="ladder-step">
             <span class="step-label">EINSTIEG</span>
-            <span class="step-tier">STARTER DIVISION</span>
+            <span class="step-tier">STARTER &amp; DIV 7</span>
           </div>
           <div class="ladder-arrow">&rarr;</div>
           <div class="ladder-step">
-            <span class="step-label">AUFBAU</span>
-            <span class="step-tier">DIVISION 5 &bull; 6</span>
+            <span class="step-label">STAMMKADER</span>
+            <span class="step-tier">DIVISION 6 &amp; 5</span>
           </div>
           <div class="ladder-arrow">&rarr;</div>
           <div class="ladder-step is-active">
-            <span class="step-label">WETTKAMPF</span>
+            <span class="step-label">SPITZENGRUPPE</span>
             <span class="step-tier">DIVISION 4</span>
           </div>
           <div class="ladder-arrow">&rarr;</div>
           <div class="ladder-step step-target">
-            <span class="step-label">ZIEL</span>
-            <span class="step-tier">DIVISION 3 &bull; HÖHER</span>
+            <span class="step-label">NÄCHSTES ZIEL</span>
+            <span class="step-tier">DIV 3 &amp; PLAYOFFS</span>
           </div>
         </div>
       </div>
@@ -58,79 +57,89 @@ import { totalTeams, communityCount, discordInviteUrl } from '../../utils/uicDat
       <!-- Bento 2: Community & Menschlichkeit (Span 4) -->
       <div class="bento-card bento-span-4">
         <div class="card-meta">
-          <span class="meta-num">02</span>
-          <span class="meta-tag">COMMUNITY</span>
+          <span class="meta-tag">DISCORD &amp; ALLTAG</span>
         </div>
 
-        <h3 class="card-title">{communityCount} SPIELER UND FANS</h3>
+        <h3 class="card-title">ÜBER {communityCount} LEUTE AUF DEM SERVER</h3>
         <p class="card-body">
-          Unsere Community bildet das verlässliche Fundament unserer Organisation. Neben den Ligaspielen organisieren wir eigene Community-Turniere, gemeinsame Abende im Sprachkanal und pflegen einen respektvollen Umgang miteinander.
+          Auch abseits der Spieltage ist im Voice immer Betrieb. Zwischen FlexQ-Runden, Clash-Wochenenden und internen Inhouses triffst du abends bekannte Stimmen statt toxischer Random-Lobbys.
         </p>
 
         <div class="community-stats-row">
           <div class="c-stat-box">
             <span class="c-stat-val">{communityCount}</span>
-            <span class="c-stat-lbl">MITGLIEDER</span>
+            <span class="c-stat-lbl">AUF DEM DISCORD</span>
           </div>
           <div class="c-stat-box">
-            <span class="c-stat-val">TÄGLICH</span>
-            <span class="c-stat-lbl">GEMEINSAMES TRAINING</span>
+            <span class="c-stat-val">SEIT 2018</span>
+            <span class="c-stat-lbl">AKTIV GEWACHSEN</span>
           </div>
         </div>
 
         <a href={discordInviteUrl} target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
-          COMMUNITY BEITRETEN &rarr;
+          AUF DEN DISCORD KOMMEN &rarr;
         </a>
       </div>
 
       <!-- Bento 3: Talentschmiede & Coaching (Span 4) -->
       <div class="bento-card bento-span-4">
         <div class="card-meta">
-          <span class="meta-num">03</span>
-          <span class="meta-tag">AUSBILDUNG</span>
+          <span class="meta-tag">SCRIMS &amp; COACHING</span>
         </div>
 
-        <h3 class="card-title">TRAINING & SPIELERFÖRDERUNG</h3>
+        <h3 class="card-title">DRAFTS, REPLAYS &amp; KLARES FEEDBACK</h3>
         <p class="card-body">
-          Regelmäßige Spielanalysen, direkte Rückmeldungen erfahrener Spieler und gezielte Vorbereitung auf anstehende Spieltage bringen jedes Team Schritt für Schritt weiter.
+          Besser wird man im Team nicht durch Zufall. Unsere Lineups scrimmen regelmäßig, planen ihre Picks vorab in RiftOPS und sprechen enge Serien gemeinsam im Replay durch.
         </p>
 
         <ul class="coaching-points">
-          <li><span>&bull;</span> Individuelle Rückmeldungen zu Rollen und Champions</li>
-          <li><span>&bull;</span> Analysen von Spielzügen, Kartenkontrolle und Drafts</li>
-          <li><span>&bull;</span> Absprache im Team und strategische Entscheidungen</li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Gegner-Scouting und Draft-Planung vor jedem Spieltag</span>
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Gemeinsame VOD-Reviews nach knappen Spielen</span>
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Interne Scrim-Partner direkt aus unseren eigenen Divisionen</span>
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Direkter Austausch auf deiner Rolle bis in Master-Elo</span>
+          </li>
         </ul>
       </div>
 
       <!-- Bento 4: Content & Broadcast Studio (Span 8) -->
       <div class="bento-card bento-span-8">
         <div class="card-meta">
-          <span class="meta-num">04</span>
-          <span class="meta-tag">ÜBERTRAGUNG & TURNIERE</span>
+          <span class="meta-tag">TWITCH &amp; TURNIERE</span>
         </div>
 
         <div class="broadcast-layout">
           <div>
-            <h3 class="card-title">SPIELTAGS-ÜBERTRAGUNG & COMMUNITY-TURNIERE</h3>
+            <h3 class="card-title">EIGENER CAST &amp; COMMUNITY-CUPS</h3>
             <p class="card-body">
-              Wir übertragen wichtige Ligaspiele mit eigenem Kommentar live auf Twitch, veranstalten regelmäßige Community-Turniere und fassen die Höhepunkte der Saison zusammen.
+              Wichtige Ligaspiele und Playoff-Serien begleiten unsere eigenen Caster live auf Twitch mit eigenem 1080p-Overlay. Zwischen den Splits richten wir außerdem offene Cups auf unserer eigenen Turnierseite aus.
             </p>
             <div class="broadcast-tags">
-              <span class="b-tag">LIVE-KOMMENTAR</span>
-              <span class="b-tag">COMMUNITY-TURNIERE</span>
-              <span class="b-tag">SPIELANALYSEN</span>
-              <span class="b-tag">SPIELER-INTERVIEWS</span>
+              <span class="b-tag">CASTER-DESK</span>
+              <span class="b-tag">PLAYOFF-STREAMS</span>
+              <span class="b-tag">COMMUNITY-CUPS</span>
+              <span class="b-tag">EIGENES OVERLAY</span>
             </div>
           </div>
 
           <div class="broadcast-metric-box">
             <div class="b-metric-item">
               <span class="b-val">1080p</span>
-              <span class="b-lbl">BILDQUALITÄT</span>
+              <span class="b-lbl">EIGENES STREAM-SETUP</span>
             </div>
             <div class="b-metric-item">
               <span class="b-val">LIVE</span>
-              <span class="b-lbl">SPIELTAGE MIT KOMMENTAR</span>
+              <span class="b-lbl">CASTER-DESK BEI TOPSPIELEN</span>
             </div>
           </div>
         </div>
@@ -323,12 +332,15 @@ import { totalTeams, communityCount, discordInviteUrl } from '../../utils/uicDat
     font-size: 0.875rem;
     color: var(--text-secondary);
     display: flex;
-    align-items: center;
-    gap: 8px;
+    align-items: flex-start;
+    gap: 9px;
+    line-height: 1.45;
   }
 
-  .coaching-points li span {
-    color: rgba(255, 255, 255, 0.4);
+  .coaching-points li svg {
+    color: #ffffff;
+    flex-shrink: 0;
+    margin-top: 3px;
   }
 
   /* Broadcast Studio */

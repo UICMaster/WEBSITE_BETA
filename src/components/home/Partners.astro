@@ -1,17 +1,18 @@
 ---
 // src/components/home/Partners.astro
+import { totalTeams } from '../../utils/uicData';
 ---
 
 <section id="partner" class="section-pad partners-section">
   <div class="container">
     <!-- Section Header -->
     <div class="section-header text-center">
-      <div class="section-badge-pill">NETZWERK & KOOPERATIONEN</div>
+      <div class="section-badge-pill">PLATTFORMEN &amp; PARTNER</div>
       <h2 class="section-title">
         UNSERE <span class="text-gradient">PARTNER</span>
       </h2>
       <p class="section-desc centered">
-        Gemeinsam im eSport. Wir arbeiten eng mit Partnern aus den Bereichen Team-Organisation, Spielanalyse und Turnierbetrieb zusammen.
+        Hinter {totalTeams} Teams steckt jede Woche jede Menge Abstimmung. Diese beiden Plattformen nutzen wir laufend für unsere Match-Vorbereitung und eigene Turniere.
       </p>
     </div>
 
@@ -34,15 +35,15 @@
           loading="lazy"
           decoding="async"
         />
-        <span class="sponsor-label text-mono">ORGANISATION & TEAM-MANAGEMENT</span>
+        <span class="sponsor-label text-mono">SCOUTING &amp; TEAM-ORGANISATION</span>
         <p class="sponsor-desc">
-          Plattform für Organisation und Teams: Verwaltet unsere Prime League Spiele und nächsten Gegner, liefert Spielanalysen und bietet Kalender-Funktionen, Events sowie Prep-Rooms für die Spieltagsvorbereitung.
+          Unser Werkzeug vor jedem Spieltag: Hier laufen unsere Prime-League-Termine zusammen, und die Teams nutzen die Prep-Rooms für Gegner-Scouting und ihre Draft-Pläne.
         </p>
         <div class="sponsor-tags text-mono" aria-label="RiftOPS Funktionen">
           <span class="sponsor-tag">PRIME LEAGUE</span>
-          <span class="sponsor-tag">ANALYSEN & GEGNER</span>
+          <span class="sponsor-tag">GEGNER-SCOUTING</span>
           <span class="sponsor-tag">PREP-ROOMS</span>
-          <span class="sponsor-tag">KALENDER & EVENTS</span>
+          <span class="sponsor-tag">SPIELPLAN</span>
         </div>
       </a>
 
@@ -64,9 +65,9 @@
           loading="lazy"
           decoding="async"
         />
-        <span class="sponsor-label text-mono">TURNIERE & EVENT-SYSTEME</span>
+        <span class="sponsor-label text-mono">TURNIERE &amp; CUP-SYSTEME</span>
         <p class="sponsor-desc">
-          Veranstaltet Turniere und Community-Events mit verschiedenen Wettkampfformaten wie Multi-Bracket, Round Robin, Swiss-System und Double K.O.
+          Turnierbetrieb und fertige Wettkampfsysteme für gemeinsame Cups: Vom schnellen Swiss-Abend über Gruppenphasen bis zum kompletten Double-Elimination-Bracket.
         </p>
         <div class="sponsor-tags text-mono" aria-label="Esport GenesiZ Turniersysteme">
           <span class="sponsor-tag">MULTI-BRACKET</span>
@@ -82,10 +83,10 @@
     <div class="partner-contact-wrap">
       <div class="partner-contact-card">
         <div class="contact-text-block">
-          <span class="contact-tag text-mono">PARTNERSCHAFT & SPONSORING</span>
-          <h3 class="contact-title">WERDE PARTNER DER ULTRA INSTINCT CREW</h3>
+          <span class="contact-tag text-mono">KOOPERATION &amp; PROJEKTE</span>
+          <h3 class="contact-title">KOOPERATION MIT DER ULTRA INSTINCT CREW</h3>
           <p class="contact-desc">
-            Präsentiere deine Marke im Umfeld der Prime League, in unseren Live-Übertragungen und vor einer aktiven Gaming-Community.
+            Du planst ein eigenes Turnier, baust ein Tool für LoL-Teams oder möchtest deine Marke in unseren Prime-League-Streams platzieren? Schreib uns direkt.
           </p>
         </div>
         <a 
