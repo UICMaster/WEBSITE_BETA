@@ -1,5 +1,5 @@
 (() => {
-  const CACHE_NAME = 'UIC-System-v51';
+  const CACHE_NAME = 'UIC-System-v52';
   const MAX_CACHE_ENTRIES = 90;
   const BASE = new URL('./', self.location.href).pathname;
   const withBase = (rel) => `${BASE}${rel.replace(/^\/+/, '')}`;
