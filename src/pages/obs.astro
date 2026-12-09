@@ -71,24 +71,24 @@ for (const t of teamOptions) {
         ? m.match_day
           ? `Playoffs R${m.match_day}`
           : 'Playoffs'
-        : `Spieltag ${m.match_day ?? '–'}`;
+        : `Spieltag ${m.match_day ?? '-'}`;
       const shortDayTitle = po
         ? m.match_day
           ? `PO R${m.match_day}`
           : 'Playoffs'
-        : `Tag ${m.match_day ?? '–'}`;
+        : `Tag ${m.match_day ?? '-'}`;
 
       if (!m.result) {
         upcomingMatchdayOptions.push({
           value: val,
-          label: `[${shortDayTitle} • ${formatMatchSlot(m.begin)}] ${t.name} vs. ${enemyName}`,
+          label: `[${shortDayTitle} / ${formatMatchSlot(m.begin)}] ${t.name} vs. ${enemyName}`,
           beginMs: m.begin ? new Date(m.begin).getTime() : Number.MAX_SAFE_INTEGER
         });
       }
       return {
         value: val,
         day: Number(m.match_day) || 0,
-        label: `${t.name} • ${dayTitle} vs. ${enemyName} (${statusStr})`
+        label: `${t.name} / ${dayTitle} vs. ${enemyName} (${statusStr})`
       };
     });
 
@@ -148,7 +148,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
           <div class="preview-stage-card">
             <div class="monitor-top-bar">
               <div class="monitor-left">
-                <span class="monitor-title text-mono">1920 &times; 1080 &bull; LIVE-VORSCHAU</span>
+                <span class="monitor-title text-mono">1920 &times; 1080 / LIVE-VORSCHAU</span>
               </div>
 
               <div class="monitor-actions">
@@ -222,7 +222,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
                     ))}
                   </optgroup>
                   {teamMatchdayGroups.map((grp) => (
-                    <optgroup label={`SPIELTAGE • ${grp.teamName.toUpperCase()} (${grp.tier.toUpperCase()})`}>
+                    <optgroup label={`SPIELTAGE / ${grp.teamName.toUpperCase()} (${grp.tier.toUpperCase()})`}>
                       {grp.matches.map((m) => (
                         <option value={m.value}>{m.label}</option>
                       ))}
@@ -235,8 +235,8 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
               <div class="dock-control-group" id="group-layout">
                 <label for="layout-selector" class="dock-lbl text-mono">CASTER-KAMERAS (16:9):</label>
                 <select id="layout-selector" class="dock-select text-mono">
-                  <option value="cam-2" selected>Duo-Caster (2 Kameras &bull; 656&times;369)</option>
-                  <option value="cam-1">Solo-Caster (1 Kamera &bull; 752&times;423)</option>
+                  <option value="cam-2" selected>Duo-Caster (2 Kameras, 656&times;369)</option>
+                  <option value="cam-1">Solo-Caster (1 Kamera, 752&times;423)</option>
                   <option value="none">Ohne Kameras (Spielplan-Ansicht)</option>
                 </select>
               </div>
@@ -374,7 +374,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
           <article class="scene-card">
             <div class="scene-card-header">
               <span class="scene-num text-mono">01</span>
-              <span class="scene-tag text-mono">VORLAUF &bull; 10S ROTATION</span>
+              <span class="scene-tag text-mono">VORLAUF / 10S ROTATION</span>
             </div>
             <h3 class="scene-title">1. START</h3>
             <p class="scene-desc">
@@ -415,7 +415,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
                 <li><strong>Scoreboard-Header:</strong> Aktuelles Team, Bilanz, Form, Spieltag und Gegner</li>
                 <li><strong>Transparente 16:9 Kamera-Cutouts:</strong> Webcams liegen in OBS hinter dem Overlay, sodass die <code class="inline-code">DESK | CASTER</code>-Labels sauber vor dem Kamerabild bleiben</li>
                 <li><strong>5-Starter-Leiste:</strong> TOP, JGL, MID, BOT, SUP mit SoloQ-Rang und KDA</li>
-                <li><strong>320px BlueBottle-Zone (760–1080px):</strong> Unten komplett frei für die BlueBottle-Quelle in OBS</li>
+                <li><strong>320px BlueBottle-Zone (760 bis 1080px):</strong> Unten komplett frei für die BlueBottle-Quelle in OBS</li>
               </ul>
             </div>
             <div class="scene-action-row">
@@ -432,7 +432,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
           <article class="scene-card">
             <div class="scene-card-header">
               <span class="scene-num text-mono">03</span>
-              <span class="scene-tag text-mono">1280&times;720 HIGHLIGHTS &bull; PAUSE</span>
+              <span class="scene-tag text-mono">1280&times;720 HIGHLIGHTS / PAUSE</span>
             </div>
             <h3 class="scene-title">3. BREAK</h3>
             <p class="scene-desc">
@@ -441,7 +441,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
             <div class="scene-detail-box">
               <span class="detail-label text-mono">INHALT:</span>
               <ul class="scene-features">
-                <li><strong>Pausen-Header &amp; Timer:</strong> „KURZE PAUSE &bull; SPIEL-HIGHLIGHTS“ mit <code class="inline-code">WEITER IN</code>-Countdown</li>
+                <li><strong>Pausen-Header &amp; Timer:</strong> „KURZE PAUSE / SPIEL-HIGHLIGHTS“ mit <code class="inline-code">WEITER IN</code>-Countdown</li>
                 <li><strong>1280&times;720 (16:9) Highlight-Cutout links:</strong> Transparent ausgestanzt für deine geschnittenen Ingame-Highlights (mit <code class="inline-code">BREAK | MATCH HIGHLIGHTS</code>-Label im Vordergrund)</li>
                 <li><strong>Team-Sidebar rechts:</strong> Aktuelles Matchup, Saisonbilanz, die 5 Starter und der Spielplan</li>
                 <li><strong>Partner &amp; Kanäle:</strong> Offizieller Partner RiftOPS, Webseite, Discord und Shop</li>
@@ -461,7 +461,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
           <article class="scene-card is-highlight">
             <div class="scene-card-header">
               <span class="scene-num text-mono">04</span>
-              <span class="scene-tag text-mono highlight-tag">INSTANT REPLAY &bull; RIFTOPS</span>
+              <span class="scene-tag text-mono highlight-tag">INSTANT REPLAY / RIFTOPS</span>
             </div>
             <h3 class="scene-title">4. REPLAY</h3>
             <p class="scene-desc">
@@ -471,7 +471,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
               <span class="detail-label text-mono">AUFBAU (TRANSPARENTES OVERLAY):</span>
               <ul class="scene-features">
                 <li><strong>Hintergrund (1920&times;1080):</strong> 100% transparent für die Vollbild-Replay-Quelle in OBS</li>
-                <li><strong>Oben links (Overlay-Design):</strong> <code class="inline-code">INSTANT REPLAY &bull; POWERED BY RIFTOPS</code> Partner-Header</li>
+                <li><strong>Oben links (Overlay-Design):</strong> <code class="inline-code">INSTANT REPLAY / POWERED BY RIFTOPS</code> Partner-Header</li>
                 <li><strong>Oben rechts (544&times;306, 16:9):</strong> Picture-in-Picture-Rahmen + <code class="inline-code">LIVE</code>-Label für das weiterlaufende Live-Spiel</li>
                 <li><strong>Unterer Bereich komplett frei:</strong> Keinerlei Verdeckung des LoL-Spectator-HUDs oder der Minimap</li>
               </ul>
@@ -569,19 +569,19 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
             <div class="diagram-header text-mono">EBENEN IN 2. PREGAME &amp; 3. BREAK (HINTER DEN LABELS)</div>
             <div class="layer-stack">
               <div class="layer-item l-top">
-                <div class="layer-badge text-mono">EBENE 1 (GANZ OBEN &bull; NUR IN 2. PREGAME)</div>
+                <div class="layer-badge text-mono">EBENE 1 (GANZ OBEN / NUR IN 2. PREGAME)</div>
                 <div class="layer-name">BlueBottle Draft Browser-Quelle</div>
-                <div class="layer-desc">Am unteren Bildschirmrand (760–1080px, 320px Höhe) positionieren. Dieser Bereich ist im Pregame-Overlay frei reserviert.</div>
+                <div class="layer-desc">Am unteren Bildschirmrand (760 bis 1080px, 320px Höhe) positionieren. Dieser Bereich ist im Pregame-Overlay frei reserviert.</div>
               </div>
 
               <div class="layer-item l-top">
-                <div class="layer-badge text-mono">EBENE 2 (MITTE &bull; VOR KAMERAS &amp; CLIPS)</div>
+                <div class="layer-badge text-mono">EBENE 2 (MITTE / VOR KAMERAS &amp; CLIPS)</div>
                 <div class="layer-name">UIC Overlay Browser-Quelle (1920 &times; 1080)</div>
                 <div class="layer-desc">Stanzt die 16:9-Kamerafenster in <strong>2. Pregame</strong> und das 1280&times;720 Highlight-Fenster in <strong>3. Break</strong> automatisch transparent aus (<code class="inline-code">alpha = 0</code>). Rahmen und Labels liegen so sauber <strong>vor</strong> dem Video!</div>
               </div>
 
               <div class="layer-item">
-                <div class="layer-badge text-mono">EBENE 3 (UNTEN &bull; HINTER DEM OVERLAY)</div>
+                <div class="layer-badge text-mono">EBENE 3 (UNTEN / HINTER DEM OVERLAY)</div>
                 <div class="layer-name">Caster-Webcams (Pregame) / Highlight-Clips (Break)</div>
                 <div class="layer-desc">Webcams (Duo: 656&times;369px, Solo: 752&times;423px) bzw. deine geschnittenen Spiel-Highlights (Break: 1280&times;720px links) unter das Overlay legen.</div>
               </div>
@@ -594,12 +594,12 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
             <div class="layer-stack">
               <div class="layer-item l-top">
                 <div class="layer-badge text-mono">EBENE 1 (GANZ OBEN)</div>
-                <div class="layer-name">UIC Replay Overlay (1920 &times; 1080 &bull; <code class="inline-code">?scene=replay</code>)</div>
-                <div class="layer-desc">Liegt ganz oben und legt das <code class="inline-code">INSTANT REPLAY &bull; POWERED BY RIFTOPS</code> Modul oben links sowie den 544&times;306 Rahmen + <code class="inline-code">LIVE</code>-Label oben rechts <strong>über</strong> beide Videoquellen.</div>
+                <div class="layer-name">UIC Replay Overlay (1920 &times; 1080 / <code class="inline-code">?scene=replay</code>)</div>
+                <div class="layer-desc">Liegt ganz oben und legt das <code class="inline-code">INSTANT REPLAY / POWERED BY RIFTOPS</code> Modul oben links sowie den 544&times;306 Rahmen + <code class="inline-code">LIVE</code>-Label oben rechts <strong>über</strong> beide Videoquellen.</div>
               </div>
 
               <div class="layer-item">
-                <div class="layer-badge text-mono">EBENE 2 (MITTE &bull; OBEN RECHTS IM PIP-RAHMEN)</div>
+                <div class="layer-badge text-mono">EBENE 2 (MITTE / OBEN RECHTS IM PIP-RAHMEN)</div>
                 <div class="layer-name">Aktuelles Live-Spiel (skaliert auf 544 &times; 306, 16:9)</div>
                 <div class="layer-desc">Deine Live-Spielaufnahme als kleine 16:9-Quelle (544&times;306px) oben rechts hinter den PiP-Rahmen des Overlays legen.</div>
               </div>
@@ -651,7 +651,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
               <tr>
                 <td><code>matchday</code></td>
                 <td>Ganzzahl (z. B. <code>1</code> bis <code>7</code>) oder Match-ID</td>
-                <td>–</td>
+                <td>-</td>
                 <td>Optional: Wählt gezielt einen bestimmten Prime League Spieltag des angegebenen Teams aus (z. B. <code>?team=prime&amp;matchday=4</code>). Ohne diesen Parameter lädt <code>?team=</code> automatisch das nächste Spiel des Teams.</td>
               </tr>
               <tr>
@@ -669,13 +669,13 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
               <tr>
                 <td><code>chat_url</code></td>
                 <td>Streamlabs Chat-Box Widget-URL (<code>https://streamlabs.com/widgets/chat-box/v1/...</code>)</td>
-                <td>–</td>
+                <td>-</td>
                 <td>Bettet den angegebenen Streamlabs Twitch-Chat direkt in das rechte Chat-Fenster der Pregame-Szene ein.</td>
               </tr>
               <tr>
                 <td><code>alert_url</code></td>
                 <td>Streamlabs Alert-Box Widget-URL (<code>https://streamlabs.com/alert-box/v3/...</code>)</td>
-                <td>–</td>
+                <td>-</td>
                 <td>Bettet die Streamlabs Alert-Box (Follows, Subs, Raids) direkt als transparente Ebene oben mittig in das Overlay ein.</td>
               </tr>
               <tr>
@@ -687,7 +687,7 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
               <tr>
                 <td><code>start</code></td>
                 <td><code>19:00</code> | <code>auto</code> | ISO-Zeit (<code>2026-11-08T19:00</code>)</td>
-                <td>–</td>
+                <td>-</td>
                 <td>Feste Zielzeit für den Countdown (übersteht ein Neuladen der Quelle). <code>auto</code> nutzt die angesetzte Startzeit des nächsten Spiels des aktiven Teams.</td>
               </tr>
               <tr>
@@ -1452,10 +1452,13 @@ upcomingMatchdayOptions.sort((a, b) => a.beginMs - b.beginMs);
     padding-left: 14px;
   }
   .scene-features li::before {
-    content: '•';
+    content: '';
     position: absolute;
     left: 0;
-    color: var(--text-muted);
+    top: 0.58em;
+    width: 6px;
+    height: 1.5px;
+    background: var(--text-muted);
   }
 
   .scene-action-row {

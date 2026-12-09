@@ -531,7 +531,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
 
       function formatSlotDate(iso) {
         var d = iso ? new Date(iso) : null;
-        if (!d || isNaN(d.getTime())) return "\u2013";
+        if (!d || isNaN(d.getTime())) return "-";
         return d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", timeZone: "Europe/Berlin" }) +
           " \u00b7 " + d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Berlin" });
       }
@@ -591,9 +591,9 @@ import EndingScene from '../components/overlay/EndingScene.astro';
       }
 
       function formatMatchDayShort(m, prefix) {
-        if (!m) return (prefix || "T") + "\u2013";
+        if (!m) return (prefix || "T") + "-";
         if (isPlayoffMatch(m)) return "PO" + (m.match_day ? m.match_day : "");
-        return (prefix || "T") + (m.match_day || "\u2013");
+        return (prefix || "T") + (m.match_day || "-");
       }
 
       // 8. Compute Team State & Automatically Select Next Match of the Given Team
@@ -739,18 +739,18 @@ import EndingScene from '../components/overlay/EndingScene.astro';
             matchedPlayer = enrichedList[rk];
           }
 
-          var pName = matchedPlayer ? matchedPlayer.name : "\u2013";
+          var pName = matchedPlayer ? matchedPlayer.name : "-";
           var pTag = matchedPlayer && matchedPlayer.tagLine ? "#" + matchedPlayer.tagLine : "";
           var pRole = matchedPlayer && matchedPlayer.role ? matchedPlayer.role : targetRole;
           var roleKey = targetRole.toLowerCase();
           var roleIconSrc = "/assets/roles/" + (roleKey === "bot" ? "bot" : roleKey) + ".webp";
           var pPhoto = matchedPlayer && matchedPlayer.photoSrc ? matchedPlayer.photoSrc : (matchedPlayer && matchedPlayer.playerId ? "/assets/profile/" + matchedPlayer.playerId + ".webp" : "/assets/profile/profile_placeholder.webp");
           var pIcon = matchedPlayer && matchedPlayer.icon ? matchedPlayer.icon : "/assets/profile/placeholder.webp";
-          var pTier = matchedPlayer ? formatTierLabel(matchedPlayer.tier, matchedPlayer.lp) : "\u2013";
-          var pWr = matchedPlayer && matchedPlayer.winRate ? matchedPlayer.winRate + "% WR" : "\u2013";
+          var pTier = matchedPlayer ? formatTierLabel(matchedPlayer.tier, matchedPlayer.lp) : "-";
+          var pWr = matchedPlayer && matchedPlayer.winRate ? matchedPlayer.winRate + "% WR" : "-";
           var pWins = matchedPlayer && matchedPlayer.wins ? matchedPlayer.wins : 0;
           var pLosses = matchedPlayer && matchedPlayer.losses ? matchedPlayer.losses : 0;
-          var showVal = function(v, suffix) { return (v === null || v === undefined) ? "\u2013" : v + (suffix || ""); };
+          var showVal = function(v, suffix) { return (v === null || v === undefined) ? "-" : v + (suffix || ""); };
 
           starters.push({
             name: pName,
@@ -763,10 +763,10 @@ import EndingScene from '../components/overlay/EndingScene.astro';
             wr: pWr,
             wins: pWins,
             losses: pLosses,
-            kda: matchedPlayer ? showVal(matchedPlayer.kda) : "\u2013",
-            dpm: matchedPlayer ? showVal(matchedPlayer.dpm) : "\u2013",
-            csm: matchedPlayer ? showVal(matchedPlayer.csm) : "\u2013",
-            kp: matchedPlayer ? showVal(matchedPlayer.kp, "%") : "\u2013",
+            kda: matchedPlayer ? showVal(matchedPlayer.kda) : "-",
+            dpm: matchedPlayer ? showVal(matchedPlayer.dpm) : "-",
+            csm: matchedPlayer ? showVal(matchedPlayer.csm) : "-",
+            kp: matchedPlayer ? showVal(matchedPlayer.kp, "%") : "-",
             isCaptain: matchedPlayer && matchedPlayer.isCaptain === true,
             isSubstitute: matchedPlayer && matchedPlayer.isSubstitute === true
           });
@@ -830,7 +830,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
 
       function buildFormBadgesHtml(formArr, emptyText) {
         var rf = formArr.slice(-5);
-        if (rf.length === 0) return '<span class="form-badge draw">' + (emptyText || "\u2013") + '</span>';
+        if (rf.length === 0) return '<span class="form-badge draw">' + (emptyText || "-") + '</span>';
         var html = "";
         for (var i = 0; i < rf.length; i++) {
           var cls = rf[i] === "W" ? "win" : (rf[i] === "L" ? "loss" : "draw");
@@ -865,7 +865,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
           var metaParts = [];
           if (state.matchStageTitle) metaParts.push(state.matchStageTitle);
           if (state.seriesLabel) metaParts.push(state.seriesLabel);
-          hudMetaDay.textContent = metaParts.join(" \u2022 ");
+          hudMetaDay.textContent = metaParts.join(" / ");
         }
 
         var startClashFormat = document.getElementById("start-clash-format");
@@ -910,14 +910,14 @@ import EndingScene from '../components/overlay/EndingScene.astro';
             var sm = state.schedule[r];
             var enemy = sm.enemy_team || {};
             var isNext = state.nextMatch && sm === state.nextMatch;
-            var resultHtml = '<span class="res-pending">\u2013</span>';
+            var resultHtml = '<span class="res-pending">-</span>';
             if (sm.result && /^\d+:\d+$/.test(sm.result)) {
               var sc = sm.result.split(":").map(Number);
               var outcome = sc[0] > sc[1] ? "win" : (sc[0] < sc[1] ? "loss" : "draw");
               resultHtml = '<span class="res-chip ' + outcome + '">' + sc[0] + ' : ' + sc[1] + '</span>';
             }
             tableHtml += '<tr class="standings-row' + (isNext ? ' is-next' : '') + '">' +
-              '<td class="td-rank text-mono">' + esc(isPlayoffMatch(sm) ? ("PO" + (sm.match_day || "")) : (sm.match_day || "\u2013")) + '</td>' +
+              '<td class="td-rank text-mono">' + esc(isPlayoffMatch(sm) ? ("PO" + (sm.match_day || "")) : (sm.match_day || "-")) + '</td>' +
               '<td class="td-team">' +
                 '<img src="' + esc(enemy.logo_url || state.fallbackLogo) + '" alt="' + esc(enemy.name || "") + '" class="td-team-logo" onerror="this.src=\'' + state.fallbackLogo + '\';">' +
                 '<span class="td-team-name">' + esc(enemy.name || "Gegner") + '</span>' +
@@ -1008,7 +1008,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
         var preUicName = document.getElementById("pregame-uic-name");
         if (preUicName) preUicName.textContent = state.displayName;
         var preUicMeta = document.getElementById("pregame-uic-meta");
-        if (preUicMeta) preUicMeta.textContent = "PRIME LEAGUE" + (state.tierUpper ? " \u2022 " + state.tierUpper : "");
+        if (preUicMeta) preUicMeta.textContent = "PRIME LEAGUE" + (state.tierUpper ? " / " + state.tierUpper : "");
 
         var preRecordVal = document.getElementById("pregame-record-val");
         if (preRecordVal) preRecordVal.textContent = state.wins + "S / " + state.losses + "N";
@@ -1021,7 +1021,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
           var mParts = [];
           if (state.matchStageTitle) mParts.push(state.matchStageTitle);
           if (state.seriesLabel) mParts.push(state.seriesLabel);
-          preMatchMeta.textContent = mParts.length > 0 ? mParts.join(" \u2022 ") : "PRIME LEAGUE";
+          preMatchMeta.textContent = mParts.length > 0 ? mParts.join(" / ") : "PRIME LEAGUE";
         }
 
         var preMatchTime = document.getElementById("pregame-match-time");
@@ -1050,7 +1050,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
               '<div class="pg-starter-body">' +
                 '<div class="pg-starter-top text-mono">' +
                   '<span class="pg-starter-role"><img src="' + sp.roleIconSrc + '" alt="">' + esc(sp.role) + '</span>' +
-                  '<span class="pg-starter-kda">' + (sp.kda !== "\u2013" ? sp.kda + " KDA" : sp.wr) + '</span>' +
+                  '<span class="pg-starter-kda">' + (sp.kda !== "-" ? sp.kda + " KDA" : sp.wr) + '</span>' +
                 '</div>' +
                 '<div class="pg-starter-name">' + esc(sp.name) + '</div>' +
                 '<div class="pg-starter-rank text-mono">' + esc(sp.tier) + '</div>' +
@@ -1062,7 +1062,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
 
         // No-Cam Schedule Panel (?layout=none)
         var nocamTeam = document.getElementById("pregame-nocam-team");
-        if (nocamTeam) nocamTeam.textContent = state.displayName.toUpperCase() + (state.seasonLabel ? " \u2022 " + state.seasonLabel : "");
+        if (nocamTeam) nocamTeam.textContent = state.displayName.toUpperCase() + (state.seasonLabel ? " / " + state.seasonLabel : "");
         var nocamSched = document.getElementById("pregame-nocam-schedule");
         if (nocamSched) {
           var ncHtml = "";
@@ -1095,7 +1095,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
         var pauseTeamInfo = document.getElementById("pause-team-info");
         if (pauseTeamInfo) pauseTeamInfo.textContent = state.displayName.toUpperCase();
         var pauseDivInfo = document.getElementById("pause-division-info");
-        if (pauseDivInfo) pauseDivInfo.textContent = "PRIME LEAGUE" + (state.tierUpper ? " \u2022 " + state.tierUpper : "");
+        if (pauseDivInfo) pauseDivInfo.textContent = "PRIME LEAGUE" + (state.tierUpper ? " / " + state.tierUpper : "");
 
         var pauseUicLogo = document.getElementById("pause-uic-logo");
         if (pauseUicLogo) pauseUicLogo.src = state.uicLogo;
@@ -1173,7 +1173,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
           var parts = [state.displayName.toUpperCase()];
           if (state.tierUpper) parts.push(state.tierUpper);
           if (state.seasonLabel) parts.push(state.seasonLabel);
-          endSub.textContent = parts.join(" \u2022 ");
+          endSub.textContent = parts.join(" / ");
         }
 
         var endLogo = document.getElementById("ending-uic-logo");
@@ -1181,12 +1181,12 @@ import EndingScene from '../components/overlay/EndingScene.astro';
         var endName = document.getElementById("ending-uic-name");
         if (endName) endName.textContent = state.displayName;
         var endDiv = document.getElementById("ending-uic-div");
-        if (endDiv) endDiv.textContent = "PRIME LEAGUE" + (state.tierUpper ? " \u2022 " + state.tierUpper : "");
+        if (endDiv) endDiv.textContent = "PRIME LEAGUE" + (state.tierUpper ? " / " + state.tierUpper : "");
 
         var endRec = document.getElementById("ending-record-val");
         if (endRec) endRec.textContent = state.wins + "S / " + state.losses + "N";
         var endWr = document.getElementById("ending-winrate-val");
-        if (endWr) endWr.textContent = state.wrPercent !== null ? (state.wrPercent + "%") : "\u2013";
+        if (endWr) endWr.textContent = state.wrPercent !== null ? (state.wrPercent + "%") : "-";
         var endForm = document.getElementById("ending-form-pills");
         if (endForm) endForm.innerHTML = buildFormBadgesHtml(state.formArr);
 
@@ -1215,7 +1215,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
               resCell = '<span class="pg-status-chip">N\u00c4CHSTES</span>';
             }
             eHtml += '<div class="et-sched-row' + (isNext ? ' is-next' : '') + '">' +
-              '<span class="et-sch-day text-mono">' + esc(isPlayoffMatch(sm) ? ("PO " + (sm.match_day || "\u2013")) : ("TAG " + (sm.match_day || "\u2013"))) + '</span>' +
+              '<span class="et-sch-day text-mono">' + esc(isPlayoffMatch(sm) ? ("PO " + (sm.match_day || "-")) : ("TAG " + (sm.match_day || "-"))) + '</span>' +
               '<div class="et-sch-opp">' +
                 '<img src="' + esc(enemy.logo_url || state.fallbackLogo) + '" alt="" class="et-sch-logo" onerror="this.src=\'' + state.fallbackLogo + '\';">' +
                 '<span class="et-sch-name">' + esc(enemy.name || "Gegner") + '</span>' +
@@ -1235,7 +1235,7 @@ import EndingScene from '../components/overlay/EndingScene.astro';
           var kParts = [state.displayName.toUpperCase()];
           if (state.matchStageTitle) kParts.push(state.matchStageTitle);
           else kParts.push("WIEDERHOLUNG");
-          rpKicker.textContent = kParts.join(" \u2022 ");
+          rpKicker.textContent = kParts.join(" / ");
         }
 
         var rpPipLabel = document.getElementById("replay-pip-matchup");
@@ -1293,12 +1293,12 @@ import EndingScene from '../components/overlay/EndingScene.astro';
         if (pauseDiv) pauseDiv.textContent = "DIE CASTER SIND IN KÜRZE ZURÜCK";
 
         var rpKicker = document.getElementById("replay-meta-kicker");
-        if (rpKicker) rpKicker.textContent = "ULTRA INSTINCT CREW \u2022 WIEDERHOLUNG";
+        if (rpKicker) rpKicker.textContent = "ULTRA INSTINCT CREW / WIEDERHOLUNG";
         var rpPipLabel = document.getElementById("replay-pip-matchup");
         if (rpPipLabel) rpPipLabel.textContent = "AKTUELLES SPIEL";
 
         var endSub = document.getElementById("ending-team-sub");
-        if (endSub) endSub.textContent = "ULTRA INSTINCT CREW \u2022 ESPORT & COMMUNITY";
+        if (endSub) endSub.textContent = "ULTRA INSTINCT CREW / ESPORT & COMMUNITY";
       }
 
       // 9. Prime League Ticker Engine

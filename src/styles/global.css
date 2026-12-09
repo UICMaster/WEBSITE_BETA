@@ -173,11 +173,41 @@ h1, h2, h3, h4, h5, h6 {
   border-color: rgba(255, 255, 255, 0.3);
 }
 
-/* Clean Section Headers */
+/* Clean Section Headers (Varied Editorial & Asymmetric Split Modes) */
 .section-header {
   margin-bottom: var(--space-xl);
   position: relative;
   z-index: 1;
+}
+
+.section-header-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: end;
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 1;
+}
+
+.section-header-split .section-desc {
+  margin-top: 0;
+  max-width: 540px;
+  justify-self: end;
+}
+
+@media (max-width: 900px) {
+  .section-header-split {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: var(--space-sm);
+  }
+
+  .section-header-split .section-desc {
+    justify-self: start;
+  }
 }
 
 .section-tag,

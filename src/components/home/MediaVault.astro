@@ -1,16 +1,16 @@
 ---
 // src/components/home/MediaVault.astro
-import { totalTeams, totalAthletes, discordInviteUrl } from '../../utils/uicData';
+import { totalTeams, discordInviteUrl } from '../../utils/uicData';
 ---
 
 <section id="medien" class="section-pad media-vault-section">
   <div class="container">
     
-    <div class="section-header">
-      <div class="section-badge-pill">LOGOS &amp; STREAM-TOOLS</div>
-      <h2 class="section-title">
-        MEDIEN & <span class="text-gradient">VORLAGEN</span>
-      </h2>
+    <div class="section-header-split">
+      <div>
+        <div class="section-badge-pill">LOGOS &amp; STREAM-TOOLS</div>
+        <h2 class="section-title">VORLAGEN &amp; LOGOS</h2>
+      </div>
       <p class="section-desc">
         Alles, was Caster, Turnier-Admins und unsere eigenen Streamer für einen Spieltag brauchen: Offizielle Vektor-Wappen sowie unser komplettes OBS- und Draft-Setup.
       </p>
@@ -84,97 +84,6 @@ import { totalTeams, totalAthletes, discordInviteUrl } from '../../utils/uicData
 
     </div>
 
-    <!-- Brand Identity Chips -->
-    <div class="brandkit-matrix">
-      
-      <!-- Brand Matrix Column 1: Core Colors -->
-      <div class="brandkit-card">
-        <div class="bkit-header">
-          <span class="bkit-tag text-mono">FARBSYSTEM</span>
-          <span class="bkit-sub text-mono">GRAUSTUFEN-PALETTE</span>
-        </div>
-        <div class="chips-stack">
-          <button type="button" class="color-chip" data-copy-hex="#000000" title="HEX-Code #000000 kopieren">
-            <div class="chip-dot" style="background: #000000; border: 1px solid rgba(255,255,255,0.3);"></div>
-            <div class="chip-text">
-              <span class="chip-title">Tiefschwarz</span>
-              <span class="chip-val text-mono" data-hex-label="#000000">#000000</span>
-            </div>
-          </button>
-          <button type="button" class="color-chip" data-copy-hex="#FFFFFF" title="HEX-Code #FFFFFF kopieren">
-            <div class="chip-dot" style="background: #FFFFFF;"></div>
-            <div class="chip-text">
-              <span class="chip-title">Reinweiß</span>
-              <span class="chip-val text-mono" data-hex-label="#FFFFFF">#FFFFFF</span>
-            </div>
-          </button>
-          <button type="button" class="color-chip" data-copy-hex="#D4D4D8" title="HEX-Code #D4D4D8 kopieren">
-            <div class="chip-dot" style="background: #D4D4D8;"></div>
-            <div class="chip-text">
-              <span class="chip-title">Silbergrau</span>
-              <span class="chip-val text-mono" data-hex-label="#D4D4D8">#D4D4D8</span>
-            </div>
-          </button>
-          <button type="button" class="color-chip" data-copy-hex="#A1A1AA" title="HEX-Code #A1A1AA kopieren">
-            <div class="chip-dot" style="background: #A1A1AA;"></div>
-            <div class="chip-text">
-              <span class="chip-title">Graphitgrau</span>
-              <span class="chip-val text-mono" data-hex-label="#A1A1AA">#A1A1AA</span>
-            </div>
-          </button>
-        </div>
-      </div>
-
-      <!-- Brand Matrix Column 2: Typography Specifications -->
-      <div class="brandkit-card">
-        <div class="bkit-header">
-          <span class="bkit-tag text-mono">TYPOGRAFIE</span>
-          <span class="bkit-sub text-mono">LOKAL & DATENSCHUTZKONFORM</span>
-        </div>
-        <div class="chips-stack">
-          <div class="spec-chip">
-            <span class="spec-role text-mono">ÜBERSCHRIFTEN & AKZENTE</span>
-            <span class="spec-font" style="font-family: var(--font-display); font-weight: 800;">PLUS JAKARTA SANS (800)</span>
-          </div>
-          <div class="spec-chip">
-            <span class="spec-role text-mono">FLIESSTEXT & MENÜS</span>
-            <span class="spec-font" style="font-family: var(--font-body); font-weight: 500;">PLUS JAKARTA SANS</span>
-          </div>
-          <div class="spec-chip">
-            <span class="spec-role text-mono">ZAHLEN & TABELLEN</span>
-            <span class="spec-font text-mono" style="font-weight: 700;">SPACE GROTESK</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Brand Matrix Column 3: Broadcast & OBS Specifications -->
-      <div class="brandkit-card">
-        <div class="bkit-header">
-          <span class="bkit-tag text-mono">BROADCAST-SPECS</span>
-          <span class="bkit-sub text-mono">OBS & OVERLAY SETUP</span>
-        </div>
-        <div class="chips-stack">
-          <div class="format-chip">
-            <span class="format-label">OBS Browser-Source</span>
-            <span class="format-dim text-mono">1920 &times; 1080 PX</span>
-          </div>
-          <div class="format-chip">
-            <span class="format-label">BlueBottle Draft-Zone</span>
-            <span class="format-dim text-mono">1920 &times; 320 PX</span>
-          </div>
-          <div class="format-chip">
-            <span class="format-label">Bildrate & Rendering</span>
-            <span class="format-dim text-mono">60 FPS &bull; OBS CEF</span>
-          </div>
-          <div class="format-chip">
-            <span class="format-label">Hintergrund & Modus</span>
-            <span class="format-dim text-mono">ALPHA TRANSPARENT</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
     <!-- 9. Statement CTA Box -->
     <div id="bewerbung" class="statement-cta-section">
       <div class="cta-content-inner">
@@ -225,7 +134,7 @@ import { totalTeams, totalAthletes, discordInviteUrl } from '../../utils/uicData
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: var(--space-xl);
-    margin-bottom: var(--space-2xl);
+    margin-bottom: var(--space-3xl);
   }
 
   .asset-card {
@@ -302,144 +211,6 @@ import { totalTeams, totalAthletes, discordInviteUrl } from '../../utils/uicData
     width: 100%;
     justify-content: center;
     border-radius: var(--radius-full);
-  }
-
-  /* Brandkit Matrix (Rich Chips) */
-  .brandkit-matrix {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: var(--space-xl);
-    margin-bottom: var(--space-3xl);
-  }
-
-  .brandkit-card {
-    background: #0d0d10;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: var(--radius-md);
-    padding: var(--space-xl);
-  }
-
-  .bkit-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    padding-bottom: var(--space-md);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    margin-bottom: var(--space-md);
-  }
-
-  .bkit-tag {
-    font-weight: 800;
-    font-size: 0.8125rem;
-    color: #ffffff;
-    letter-spacing: 0.06em;
-  }
-
-  .bkit-sub {
-    font-size: 0.625rem;
-    color: var(--text-secondary);
-  }
-
-  .chips-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .color-chip {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-    padding: 8px 12px;
-    background: #141418;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-sm);
-    cursor: pointer;
-    text-align: left;
-    transition: border-color var(--transition-fast), background var(--transition-fast);
-  }
-
-  .color-chip:hover {
-    background: #191920;
-    border-color: rgba(255, 255, 255, 0.28);
-  }
-
-  .color-chip.is-copied {
-    border-color: #34d399;
-  }
-
-  .color-chip.is-copied .chip-val {
-    color: #34d399;
-  }
-
-  .chip-dot {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
-
-  .chip-text {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-  }
-
-  .chip-title {
-    font-size: 0.8125rem;
-    font-weight: 600;
-    color: var(--text-primary);
-  }
-
-  .chip-val {
-    font-size: 0.75rem;
-    font-weight: 700;
-    color: var(--text-secondary);
-  }
-
-  .spec-chip {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding: 10px 12px;
-    background: #141418;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-sm);
-  }
-
-  .spec-role {
-    font-size: 0.625rem;
-    color: var(--text-secondary);
-    letter-spacing: 0.08em;
-  }
-
-  .spec-font {
-    font-size: 0.9375rem;
-    color: #ffffff;
-  }
-
-  .format-chip {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 9px 12px;
-    background: #141418;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-sm);
-  }
-
-  .format-label {
-    font-size: 0.8125rem;
-    font-weight: 600;
-    color: var(--text-primary);
-  }
-
-  .format-dim {
-    font-size: 0.75rem;
-    font-weight: 700;
-    color: var(--text-secondary);
   }
 
   /* 9. High-Impact Statement CTA Box (With Sleek Glare Detail) */
@@ -538,21 +309,3 @@ import { totalTeams, totalAthletes, discordInviteUrl } from '../../utils/uicData
     border-color: rgba(255, 255, 255, 0.2);
   }
 </style>
-
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-copy-hex]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const hex = btn.getAttribute('data-copy-hex');
-      const label = btn.querySelector<HTMLElement>('[data-hex-label]');
-      if (!hex || !label) return;
-
-      navigator.clipboard?.writeText(hex).catch(() => {});
-      btn.classList.add('is-copied');
-      label.textContent = 'KOPIERT ✓';
-      setTimeout(() => {
-        btn.classList.remove('is-copied');
-        label.textContent = label.getAttribute('data-hex-label') || hex;
-      }, 1500);
-    });
-  });
-</script>

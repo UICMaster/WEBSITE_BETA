@@ -103,7 +103,7 @@ const breadcrumbItems = [
   ...pathSegments.map((seg, idx) => {
     const accPath = `/${pathSegments.slice(0, idx + 1).join('/')}/`;
     const isLast = idx === pathSegments.length - 1;
-    const cleanTitle = title.split('|')[0].split('–')[0].trim();
+    const cleanTitle = title.split('|')[0].trim();
     const label = breadcrumbLabelMap[seg.toLowerCase()] || (isLast && cleanTitle ? cleanTitle : seg.toUpperCase());
     return {
       "@type": "ListItem",

@@ -175,9 +175,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
     
     <div class="section-header">
       <div class="section-badge-pill">PRIME LEAGUE KADER</div>
-      <h2 class="section-title">
-        UNSERE <span class="text-gradient">TEAMS</span>
-      </h2>
+      <h2 class="section-title">UNSERE TEAMS</h2>
       <p class="section-desc">
         Hier stehen alle {totalTeams} aktiven Lineups mit aktuell {totalAthletes} gemeldeten Spielern. Klick dich durch die Kader für aktuelle SoloQ-Ränge und die Werte aus den letzten Partien.
       </p>
@@ -233,7 +231,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
           <select id="team-dropdown-select" class="teams-select" aria-label="Schnellauswahl Team">
             {teamsList.map((team, idx) => (
               <option value={team.key} selected={idx === 0}>
-                {team.displayName} ({team.tier} &bull; {team.rosterSize} Spieler)
+                {team.displayName} ({team.tier}, {team.rosterSize} Spieler)
               </option>
             ))}
           </select>
@@ -392,7 +390,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
                           )}
                         </div>
                         <span class="p-lvl text-mono">
-                          {player.tagLine ? `#${player.tagLine} • ` : ''}STUFE {player.level}
+                          {player.tagLine ? `#${player.tagLine} / ` : ''}STUFE {player.level}
                         </span>
                       </div>
 
@@ -486,7 +484,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
                           <div class="history-spark-box" aria-label="Formkurve der letzten 10 Spiele">
                             <div class="spark-header">
                               <span class="spark-lbl">FORMVERLAUF (10 SPIELE)</span>
-                              <span class="spark-sub" data-default-text="KDA • DPM">KDA &bull; DPM</span>
+                              <span class="spark-sub" data-default-text="KDA / DPM">KDA / DPM</span>
                             </div>
                             <div class="spark-bars">
                               {player.kdaHistory.map((h, i) => (
@@ -495,7 +493,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
                                   data-game={i + 1}
                                   data-kda={h.kda}
                                   data-dpm={h.dpm}
-                                  title={`Spiel ${i + 1}: ${h.kda} KDA • ${h.dpm} DPM`}
+                                  title={`Spiel ${i + 1}: ${h.kda} KDA / ${h.dpm} DPM`}
                                 >
                                   <span
                                     class={`spark-bar ${h.isHigh ? 'is-high' : ''}`}
@@ -1392,7 +1390,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
         const g = col.getAttribute('data-game');
         const kda = col.getAttribute('data-kda');
         const dpm = col.getAttribute('data-dpm');
-        sub.textContent = `S${g} • ${kda} KDA • ${dpm} DPM`;
+        sub.textContent = `S${g}: ${kda} KDA / ${dpm} DPM`;
       }
     });
 
@@ -1407,7 +1405,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
       box.querySelectorAll('.spark-col.is-hovered').forEach((c) => c.classList.remove('is-hovered'));
       const sub = box.querySelector('.spark-sub');
       if (sub) {
-        sub.textContent = sub.getAttribute('data-default-text') || 'KDA • DPM';
+        sub.textContent = sub.getAttribute('data-default-text') || 'KDA / DPM';
       }
     });
   }
@@ -1477,7 +1475,7 @@ const playerSearchIndex = teamsList.flatMap((t) =>
 
           const metaSpan = document.createElement('span');
           metaSpan.className = 'search-hit-meta';
-          metaSpan.textContent = `${hit.teamName} • ${hit.tier}`;
+          metaSpan.textContent = `${hit.teamName} (${hit.tier})`;
 
           main.appendChild(nameSpan);
           main.appendChild(metaSpan);

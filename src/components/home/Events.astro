@@ -102,11 +102,11 @@ const eventsJsonLd = events.map((event) => {
 
   <div class="container">
     
-    <div class="section-header">
-      <div class="section-badge-pill">SPIELTAGE &amp; EVENTS</div>
-      <h2 class="section-title">
-        GEPLANTE <span class="text-gradient">TERMINE</span>
-      </h2>
+    <div class="section-header-split">
+      <div>
+        <div class="section-badge-pill">SPIELTAGE &amp; EVENTS</div>
+        <h2 class="section-title">GEPLANTE TERMINE</h2>
+      </div>
       <p class="section-desc">
         Wann das nächste Team in die Kluft startet und welche Community-Abende anstehen. Jeden Eintrag kannst du dir direkt in deinen Kalender speichern.
       </p>
@@ -135,7 +135,7 @@ const eventsJsonLd = events.map((event) => {
                 <div class="event-date-cluster">
                   <div class="event-date-chip text-mono">
                     <span class="event-day-val">{day}. {month}</span>
-                    <span class="event-sep">&bull;</span>
+                    <span class="event-sep" aria-hidden="true"></span>
                     <span class="event-time-val">{time} UHR</span>
                   </div>
                   <span class={`match-status-badge ${isConfirmed ? 'is-confirmed' : 'is-unconfirmed'}`}>
@@ -301,7 +301,10 @@ const eventsJsonLd = events.map((event) => {
   }
 
   .event-sep {
-    color: rgba(255, 255, 255, 0.25);
+    width: 1px;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.24);
+    flex-shrink: 0;
   }
 
   .event-time-val {

@@ -56,9 +56,9 @@ import { honoredPlayers } from '../../utils/honoredData';
 
               <div class="hc-meta-strip text-mono">
                 <span>{player.seasons.length} {player.seasons.length === 1 ? 'SPLIT' : 'SPLITS'}</span>
-                <span>&bull;</span>
+                <span aria-hidden="true">/</span>
                 <span>{player.audioTrack ? '1 AUDIO' : '0 AUDIOS'}</span>
-                <span>&bull;</span>
+                <span aria-hidden="true">/</span>
                 <span>{player.videos.length} {player.videos.length === 1 ? 'VIDEO' : 'VIDEOS'}</span>
               </div>
 
