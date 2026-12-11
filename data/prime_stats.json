@@ -491,7 +491,7 @@
         "trackStats": true,
         "discordId": "282564643749232640",
         "rosterStatus": "starter",
-        "isCaptain": false,
+        "isCaptain": true,
         "honored": false,
         "api_id": 1643322,
         "api_name": "Voracity",
@@ -555,7 +555,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-11T04:55:23.999121+01:00"
+      "updated_at": "2026-12-11T22:20:53.578158+01:00"
     },
     "matches": [
       {
@@ -608,8 +608,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -663,8 +663,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -773,8 +773,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -828,8 +828,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -883,8 +883,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -938,8 +938,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -993,8 +993,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -1048,8 +1048,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       },
@@ -1062,7 +1062,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170425",
-        "updated_at": "2026-12-11T02:50:40.745551+01:00",
+        "updated_at": "2026-12-11T22:21:05.832480+01:00",
         "enemy_team": null,
         "team_lineup": []
       },
@@ -1116,8 +1116,8 @@
             "id": 1643322,
             "summoner_name": "UIC Voracity#0711",
             "name": "Voracity",
-            "is_leader": false,
-            "updated_at": "2026-12-06T21:35:26.434444+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T21:20:34.173236+01:00"
           }
         ]
       }
@@ -1167,11 +1167,11 @@
         "trackStats": true,
         "discordId": "315184207594782730",
         "rosterStatus": "starter",
-        "isCaptain": false,
+        "isCaptain": true,
         "honored": false,
-        "api_id": null,
-        "api_name": null,
-        "in_api_roster": false
+        "api_id": 1432161,
+        "api_name": "IPM Flow",
+        "in_api_roster": true
       },
       {
         "playerId": "0086",
@@ -1281,7 +1281,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212852.jpg?1792708654",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212852",
-      "updated_at": "2026-12-11T04:26:20.595483+01:00"
+      "updated_at": "2026-12-11T22:20:55.634528+01:00"
     },
     "matches": [
       {
@@ -1306,36 +1306,36 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 1815406,
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -1361,36 +1361,36 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 1815406,
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -1417,7 +1417,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1431,14 +1431,14 @@
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1472,7 +1472,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1486,14 +1486,14 @@
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1527,7 +1527,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1541,14 +1541,14 @@
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1582,7 +1582,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1596,14 +1596,14 @@
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1637,7 +1637,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1658,7 +1658,7 @@
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1692,7 +1692,7 @@
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2069062,
@@ -1713,7 +1713,7 @@
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 1401242,
@@ -1765,36 +1765,36 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 1815406,
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -1820,36 +1820,36 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 1815406,
             "summoner_name": "UIC Bardie3#0711",
             "name": "Chrizz2710",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.664589+01:00"
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -1875,29 +1875,29 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           },
           {
             "id": 2286224,
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 657213,
@@ -1930,8 +1930,8 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2330276,
@@ -1959,7 +1959,7 @@
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -1985,15 +1985,15 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2167118,
@@ -2007,14 +2007,14 @@
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -2040,15 +2040,15 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2291693,
@@ -2062,14 +2062,14 @@
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -2095,15 +2095,15 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2291693,
@@ -2117,14 +2117,14 @@
             "summoner_name": "UIC Rayando07#Help",
             "name": "GLT Rayando07",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.661950+01:00"
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
           },
           {
             "id": 925501,
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       },
@@ -2156,7 +2156,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170346",
-        "updated_at": "2026-12-11T02:50:44.806925+01:00",
+        "updated_at": "2026-12-11T22:21:01.810817+01:00",
         "enemy_team": {
           "id": 183341,
           "name": "Randomly Inting People",
@@ -2164,7 +2164,43 @@
           "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/183341",
           "logo_url": "https://cdn0.heartbase.gg/league_team_logos/183000/183341.jpg?1731836690"
         },
-        "team_lineup": []
+        "team_lineup": [
+          {
+            "id": 1432161,
+            "summoner_name": "UIC BL4CKPINKFAN#FLOW",
+            "name": "IPM Flow",
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
+          },
+          {
+            "id": 2291693,
+            "summoner_name": "Zephyr#Janna",
+            "name": "jannaeuw",
+            "is_leader": false,
+            "updated_at": "2026-12-06T16:51:40.672641+01:00"
+          },
+          {
+            "id": 1815406,
+            "summoner_name": "UIC Bardie3#0711",
+            "name": "Chrizz2710",
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.648217+01:00"
+          },
+          {
+            "id": 2286224,
+            "summoner_name": "UIC Rayando07#Help",
+            "name": "GLT Rayando07",
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.645360+01:00"
+          },
+          {
+            "id": 925501,
+            "summoner_name": "UIC Davy#JGL",
+            "name": "Davyjgl",
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
+          }
+        ]
       },
       {
         "id": 44848,
@@ -2188,15 +2224,15 @@
             "id": 1432161,
             "summoner_name": "UIC BL4CKPINKFAN#FLOW",
             "name": "IPM Flow",
-            "is_leader": false,
-            "updated_at": "2026-12-11T04:53:54.725694+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-11T22:20:55.642037+01:00"
           },
           {
             "id": 2228388,
             "summoner_name": "UIC xd2#LISA",
             "name": "stev7",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.667255+01:00"
+            "updated_at": "2026-12-11T10:05:36.462621+01:00"
           },
           {
             "id": 2291693,
@@ -2217,7 +2253,7 @@
             "summoner_name": "UIC Davy#JGL",
             "name": "Davyjgl",
             "is_leader": true,
-            "updated_at": "2026-12-06T16:51:40.652873+01:00"
+            "updated_at": "2026-12-11T22:20:55.639426+01:00"
           }
         ]
       }
@@ -4818,7 +4854,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-11T04:55:03.706622+01:00"
+      "updated_at": "2026-12-11T22:20:57.655398+01:00"
     },
     "matches": [
       {
@@ -5325,7 +5361,7 @@
         "confirmed": true,
         "result": null,
         "prime_league_link": "https://www.primeleague.gg/de/leagues/matches/1170349",
-        "updated_at": "2026-12-11T02:50:49.817624+01:00",
+        "updated_at": "2026-12-11T22:21:08.860738+01:00",
         "enemy_team": {
           "id": 118189,
           "name": "Boosted Muchachos",
