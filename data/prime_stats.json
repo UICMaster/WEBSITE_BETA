@@ -127,7 +127,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/116000/116908.jpg?1768526642",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/116908",
-      "updated_at": "2026-12-29T11:03:07.125937+01:00"
+      "updated_at": "2026-12-29T19:18:15.990882+01:00"
     },
     "matches": [
       {
@@ -585,7 +585,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212586.jpg?1790233362",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212586",
-      "updated_at": "2026-12-29T10:56:29.822149+01:00"
+      "updated_at": "2026-12-29T19:11:40.882810+01:00"
     },
     "matches": []
   },
@@ -874,7 +874,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/208000/208606.jpg?1786906544",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/208606",
-      "updated_at": "2026-12-29T10:56:52.103028+01:00"
+      "updated_at": "2026-12-29T19:12:04.140724+01:00"
     },
     "matches": [
       {
@@ -907,14 +907,14 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 2023541,
             "summoner_name": "UIC fiderum#274",
             "name": "fiderum",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:03:27.490144+01:00"
+            "updated_at": "2026-12-29T19:18:37.235379+01:00"
           },
           {
             "id": 1425432,
@@ -928,7 +928,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       },
@@ -962,7 +962,7 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 1568882,
@@ -983,7 +983,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       },
@@ -1017,7 +1017,7 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 1568882,
@@ -1038,7 +1038,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       },
@@ -1091,14 +1091,14 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 2023541,
             "summoner_name": "UIC fiderum#274",
             "name": "fiderum",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:03:27.490144+01:00"
+            "updated_at": "2026-12-29T19:18:37.235379+01:00"
           },
           {
             "id": 1425432,
@@ -1112,7 +1112,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       },
@@ -1146,7 +1146,7 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 1568882,
@@ -1167,7 +1167,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       },
@@ -1201,7 +1201,7 @@
             "summoner_name": "UIC Levin2Go#ATN",
             "name": "Levin2Go",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.188389+01:00"
+            "updated_at": "2026-12-29T19:16:28.961209+01:00"
           },
           {
             "id": 1568882,
@@ -1222,7 +1222,7 @@
             "summoner_name": "UIC Phântox#ATN",
             "name": "xPhantox",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:01:18.207730+01:00"
+            "updated_at": "2026-12-29T19:16:28.970213+01:00"
           }
         ]
       }
@@ -1331,7 +1331,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/206000/206270.jpg?1790101577",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/206270",
-      "updated_at": "2026-12-29T11:01:04.001656+01:00"
+      "updated_at": "2026-12-29T19:16:12.803869+01:00"
     },
     "matches": [
       {
@@ -1950,7 +1950,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/207000/207696.jpg?1774892477",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/207696",
-      "updated_at": "2026-12-29T10:58:33.347367+01:00"
+      "updated_at": "2026-12-29T19:13:45.363129+01:00"
     },
     "matches": [
       {
@@ -2438,7 +2438,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/208000/208694.jpg?1797894006",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/208694",
-      "updated_at": "2026-12-29T10:57:26.852542+01:00"
+      "updated_at": "2026-12-29T19:12:37.541069+01:00"
     },
     "matches": [
       {
@@ -2760,7 +2760,7 @@
             "summoner_name": "UIC Goku#UIC",
             "name": "DiamondGoku",
             "is_leader": true,
-            "updated_at": "2026-12-29T11:03:07.134801+01:00"
+            "updated_at": "2026-12-29T19:18:15.995020+01:00"
           },
           {
             "id": 2300895,
@@ -2920,7 +2920,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212473.jpg?1777401024",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212473",
-      "updated_at": "2026-12-29T10:56:10.653494+01:00"
+      "updated_at": "2026-12-29T19:11:21.709829+01:00"
     },
     "matches": [
       {
@@ -3414,7 +3414,7 @@
             "summoner_name": "UIC Shenycrane#Vugel",
             "name": "Shenycrane",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:03:07.150846+01:00"
+            "updated_at": "2026-12-29T19:18:16.005649+01:00"
           }
         ]
       },
@@ -3469,7 +3469,7 @@
             "summoner_name": "UIC Shenycrane#Vugel",
             "name": "Shenycrane",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:03:07.150846+01:00"
+            "updated_at": "2026-12-29T19:18:16.005649+01:00"
           }
         ]
       },
@@ -3524,7 +3524,7 @@
             "summoner_name": "UIC Shenycrane#Vugel",
             "name": "Shenycrane",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:03:07.150846+01:00"
+            "updated_at": "2026-12-29T19:18:16.005649+01:00"
           }
         ]
       },
@@ -3579,7 +3579,7 @@
             "summoner_name": "UIC Shenycrane#Vugel",
             "name": "Shenycrane",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:03:07.150846+01:00"
+            "updated_at": "2026-12-29T19:18:16.005649+01:00"
           }
         ]
       }
@@ -3803,9 +3803,9 @@
         "rosterStatus": "starter",
         "isCaptain": false,
         "honored": false,
-        "api_id": 1486717,
-        "api_name": "UIC Lynx",
-        "in_api_roster": true
+        "api_id": null,
+        "api_name": null,
+        "in_api_roster": false
       },
       {
         "playerId": "0099",
@@ -3851,16 +3851,6 @@
         "api_id": 810479,
         "in_api_roster": true,
         "missing_in_local": true
-      },
-      {
-        "playerId": "UNKNOWN_LOCAL",
-        "gameName": "UIC trance#zzxo",
-        "role": "UNKNOWN",
-        "rosterStatus": "api_only",
-        "isCaptain": false,
-        "api_id": 2192699,
-        "in_api_roster": true,
-        "missing_in_local": true
       }
     ],
     "api_meta": {
@@ -3870,7 +3860,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211794.jpg?1790878967",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211794",
-      "updated_at": "2026-12-29T11:06:09.624889+01:00"
+      "updated_at": "2026-12-29T19:10:25.004876+01:00"
     },
     "matches": [
       {
@@ -3923,8 +3913,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -3978,8 +3968,8 @@
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4027,14 +4017,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4082,14 +4072,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4137,14 +4127,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4192,14 +4182,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4247,14 +4237,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       },
@@ -4302,14 +4292,14 @@
             "summoner_name": "UIC trance#zzxo",
             "name": "trancegodzx",
             "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.638700+01:00"
+            "updated_at": "2026-12-29T19:13:59.519018+01:00"
           },
           {
             "id": 1486717,
             "summoner_name": "UIC Lynx#XIV",
             "name": "UIC Lynx",
-            "is_leader": false,
-            "updated_at": "2026-12-29T11:06:09.634565+01:00"
+            "is_leader": true,
+            "updated_at": "2026-12-29T19:16:29.956745+01:00"
           }
         ]
       }
@@ -4523,7 +4513,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/203000/203447.jpg?1797012894",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/203447",
-      "updated_at": "2026-12-29T11:05:33.816148+01:00"
+      "updated_at": "2026-12-29T19:09:48.821775+01:00"
     },
     "matches": [
       {
@@ -5061,7 +5051,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/211000/211165.jpg?1790244694",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/211165",
-      "updated_at": "2026-12-29T11:03:14.211182+01:00"
+      "updated_at": "2026-12-29T19:18:27.090546+01:00"
     },
     "matches": [
       {
@@ -5539,7 +5529,7 @@
       "division": null,
       "logo_url": "https://cdn0.heartbase.gg/league_team_logos/212000/212432.jpg?1789934435",
       "prime_league_link": "https://www.primeleague.gg/de/leagues/teams/212432",
-      "updated_at": "2026-12-29T10:56:03.479997+01:00"
+      "updated_at": "2026-12-29T19:11:14.496664+01:00"
     },
     "matches": [
       {
